@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: Nov30
+
+  profiles:
+    active: default
+
+greetings: Hello From Default Profile
+myspring:
+  datasource: jdbc://mysql/localhost:3306/userdb
+  username: root
+  password: 12345678
