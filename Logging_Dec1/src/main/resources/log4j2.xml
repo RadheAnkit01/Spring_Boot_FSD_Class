@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Configuration xmlns="https://logging.apache.org/xml/ns"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:schemaLocation="
+                   https://logging.apache.org/xml/ns
+                   https://logging.apache.org/xml/ns/log4j-config-2.xsd">
+    <!-- defining where you want to print log-->
+    <Appenders>
+        <Console name="radhe_console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d - [%c] - %p - %m%n"/>
+        </Console>
+    </Appenders>
+
+
+    <Loggers>
+        <!-- Qualified class/package name you want to configure or participate in logging -->
+        <Logger name="org.example" level="ALL">
+            <AppenderRef ref="radhe_console"/>
+        </Logger>
+    </Loggers>
+
+
+</Configuration>
