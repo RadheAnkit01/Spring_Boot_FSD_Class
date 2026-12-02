@@ -1,0 +1,6 @@
+2026-12-02 12:16:11,225 - [org.example.Main] - TRACE - From Trace Logger
+2026-12-02 12:16:11,228 - [org.example.Main] - DEBUG - From Debug Logger
+2026-12-02 12:16:11,228 - [org.example.Main] - INFO - From Info Logger
+2026-12-02 12:16:11,229 - [org.example.Main] - WARN - From Warning Logger
+2026-12-02 12:16:11,229 - [org.example.Main] - ERROR - From Error Logger
+2026-12-02 12:16:11,229 - [org.example.Main] - FATAL - From Fatal Logger

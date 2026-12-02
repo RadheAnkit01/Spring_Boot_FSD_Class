@@ -9,6 +9,9 @@
         <Console name="radhe_console" target="SYSTEM_OUT">
             <PatternLayout pattern="%d - [%c] - %p - %m%n"/>
         </Console>
+        <File name="my_file" fileName="logs/mylog.log" append="false">
+            <PatternLayout pattern="%d - [%c] - %p - %m%n" />
+        </File>
     </Appenders>
 
 
@@ -16,6 +19,7 @@
         <!-- Qualified class/package name you want to configure or participate in logging -->
         <Logger name="org.example" level="ALL">
             <AppenderRef ref="radhe_console"/>
+            <AppenderRef ref="my_file"/>
         </Logger>
     </Loggers>
 

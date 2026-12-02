@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<configuration>
+    <appender name="my_console" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>
+                %d - %c - %p - %m %n
+            </pattern>
+        </encoder>
+    </appender>
+    <root level="trace">
+        <appender-ref ref="my_console"/>
+    </root>
+    <logger name="com.pwioi.spblog" level="trace">
+        <appender-ref ref="my_console"/>
+    </logger>
+</configuration>
