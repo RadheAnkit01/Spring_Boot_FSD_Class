@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: logbackfinal
+
+#logging:
+#  level:
+#    root: trace
+#  file:
+#    name: logs/mylog.log
+#  pattern:
+#    console: "%d - %c - [%p] - {%m} %n"
+#    file: "%d | %c | [%p] | {%m} %n"
