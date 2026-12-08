@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: JPA_MySql
+  datasource:
+    url: jdbc:mysql://localhost:3306/ojt_practice
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
