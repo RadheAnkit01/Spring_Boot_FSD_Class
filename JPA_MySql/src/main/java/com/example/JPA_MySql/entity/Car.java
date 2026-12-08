@@ -2,6 +2,7 @@ package com.example.JPA_MySql.entity;
 
 
 import jakarta.persistence.*;
+import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.ToString;
