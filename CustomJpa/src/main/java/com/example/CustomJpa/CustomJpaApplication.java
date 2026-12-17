@@ -7,9 +7,12 @@ import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 
 import java.util.List;
-import java.util.Optional;
 
 @SpringBootApplication
 @AllArgsConstructor
@@ -57,10 +60,23 @@ public class CustomJpaApplication implements ApplicationRunner {
 //		studentRepository.saveAll(students);
 
 
-		List<Student> students1 = studentRepository.findByEmail("ankit@gmail.com");
-		for(Student s: students1){
-			System.out.println(s.getId()+ "  " + s.getName());
-		}
+//		List<Student> students1 = studentRepository.findByEmail("ankit@gmail.com");
+//		for(Student s: students1){
+//			System.out.println(s.getId()+ "  " + s.getName());
+//		}
+
+
+
+		// Pageable
+		Pageable pageable = PageRequest.of(0,50);
+        Page<Student> studentPage = studentRepository.findAll(pageable);
+//		studentPage.getContent().forEach(System.out::println);
+
+
+		//Sorting Pageable
+		Sort sort = Sort.by("name").ascending().and(Sort.by("id").descending());
+		List<Student> students = studentRepository.findAll(sort);
+		students.forEach(System.out::println);
 
 	}
 }
