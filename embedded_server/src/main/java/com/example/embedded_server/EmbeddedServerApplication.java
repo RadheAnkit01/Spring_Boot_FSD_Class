@@ -19,7 +19,7 @@ public class EmbeddedServerApplication  extends SpringBootServletInitializer {
 
 }
 
-// embedded_server, Embedded Jetty servlet container as default server in this project
+// embedded_server, Embedded Jetty servlet container as default server in this project, learned how to run external tomcat server usign war package and run catalina.sh
 
 // Creating Jar File for deployment
 
