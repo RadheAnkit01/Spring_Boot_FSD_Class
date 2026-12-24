@@ -1,0 +1,49 @@
+24-Dec-2026 11:55:55.024 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.30
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 3 2026 00:07:58 UTC
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.30.0
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Mac OS X
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            27.2.1
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          aarch64
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /Applications/Android Studio.app/Contents/jbr/Contents/Home
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+-15348964-b329.117
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            JetBrains s.r.o.
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30
+24-Dec-2026 11:55:55.025 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30
+24-Dec-2026 11:55:55.031 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/conf/logging.properties
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --enable-native-access=ALL-UNNAMED
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30
+24-Dec-2026 11:55:55.032 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/temp
+24-Dec-2026 11:55:55.038 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/Users/radhe/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+24-Dec-2026 11:55:55.160 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+24-Dec-2026 11:55:55.177 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [261] milliseconds
+24-Dec-2026 11:55:55.193 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+24-Dec-2026 11:55:55.193 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.30]
+24-Dec-2026 11:55:55.204 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/embedded_server-0.0.1-SNAPSHOT.war]
+24-Dec-2026 11:55:55.948 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+24-Dec-2026 11:55:57.001 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/embedded_server-0.0.1-SNAPSHOT.war] has finished in [1,797] ms
+24-Dec-2026 11:55:57.002 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/docs]
+24-Dec-2026 11:55:57.012 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/docs] has finished in [10] ms
+24-Dec-2026 11:55:57.012 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/manager]
+24-Dec-2026 11:55:57.026 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/manager] has finished in [14] ms
+24-Dec-2026 11:55:57.026 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/examples]
+24-Dec-2026 11:55:57.137 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/examples] has finished in [111] ms
+24-Dec-2026 11:55:57.137 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/ROOT]
+24-Dec-2026 11:55:57.143 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/ROOT] has finished in [6] ms
+24-Dec-2026 11:55:57.144 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/host-manager]
+24-Dec-2026 11:55:57.151 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/radhe/Desktop/Programming/SpringBoot/Spring_Boot_FSD_Class/Assets/Server/apache-tomcat-11.0.30/webapps/host-manager] has finished in [7] ms
+24-Dec-2026 11:55:57.152 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+24-Dec-2026 11:55:57.158 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1980] milliseconds
+24-Dec-2026 12:18:08.435 INFO [Thread-2] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+24-Dec-2026 12:18:08.451 INFO [Thread-2] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+24-Dec-2026 12:18:08.488 INFO [Thread-2] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+24-Dec-2026 12:18:08.501 INFO [Thread-2] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]

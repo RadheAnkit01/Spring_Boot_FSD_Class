@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Created-By: Maven WAR Plugin 3.5.1
+Java-Version: 21
+Build-Jdk-Spec: 25
+Implementation-Title: 
+Implementation-Version: 0.0.1-SNAPSHOT
+Main-Class: org.springframework.boot.loader.launch.WarLauncher
+Start-Class: com.example.embedded_server.EmbeddedServerApplication
+Spring-Boot-Version: 4.2.1
+Spring-Boot-Classes: WEB-INF/classes/
+Spring-Boot-Lib: WEB-INF/lib/
+Spring-Boot-Lib-Provided: WEB-INF/lib-provided/
+Spring-Boot-Classpath-Index: WEB-INF/classpath.idx
+Spring-Boot-Layers-Index: WEB-INF/layers.idx
+
