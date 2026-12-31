@@ -1,3 +1,15 @@
 spring:
   application:
     name: embedded_server
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/ojt_practice
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true

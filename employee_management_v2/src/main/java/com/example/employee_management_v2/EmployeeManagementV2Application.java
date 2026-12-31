@@ -1,0 +1,13 @@
+package com.example.employee_management_v2;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class EmployeeManagementV2Application {
+
+	public static void main(String[] args) {
+		SpringApplication.run(EmployeeManagementV2Application.class, args);
+	}
+
+}
